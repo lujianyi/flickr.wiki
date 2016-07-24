@@ -10,4 +10,4 @@
 
 5. Make `.env` file, run `cp .env.example .env`.
 
-6. Generate app key, run `php artisan key:generate1`.
+6. Generate app key, run `php artisan key:generate`.
